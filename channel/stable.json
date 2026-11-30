@@ -1,122 +1,122 @@
 {
-    "channel":  "stable",
-    "releases":  [
-                     {
-                         "version":  "0.1.30",
-                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261130091039/edge-config-0.1.30-x64.exe",
-                         "sha256":  "a856e8e4446ee54bd0d0dc372640532451ed66fd73680beb33d5a1e3a786b01f",
-                         "size":  196558787,
-                         "notes":  "Passkey: táº¡o \u0026 Ä‘Äƒng nháº­p passkey (Googleâ€¦) ngay trÃªn mÃ¡y, khÃ´ng cáº§n quÃ©t QR; lÆ°u theo profile \u0026 mang Ä‘i Ä‘Æ°á»£c. ÄÄƒng video Facebook theo lá»‹ch dáº¡ng hÃ ng Ä‘á»£i: tá»± chia nhá» má»—i ngÃ y Ä‘á»ƒ FB khÃ´ng cháº·n, bÃ¡o tráº¡ng thÃ¡i/quÃ¡ giá» vÃ o Excel. Cáº£i tiáº¿n Tá»± Ä‘á»™ng hoÃ¡ \u0026 Lá»‹ch cháº¡y + nhiá»u sá»­a lá»—i á»•n Ä‘á»‹nh.",
-                         "publishedAt":  "2026-11-30T02:06:59+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.28",
-                         "url":  "https://dl.lvc.vn/app/channel/stable/edge-config-0.1.28-x64.exe",
-                         "sha256":  "4a476fad52a74316d17c500d2f77368021fa9f9b9aef2bae7333697dcd365f9c",
-                         "size":  196542291,
-                         "notes":  "",
-                         "publishedAt":  "2026-11-26T16:52:03+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.14",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.14-x64.exe",
-                         "sha256":  "a54d9e02f1fcd1b6774f1efeb72990c340fa73efbf9b6df82b6d6247f1a8fdb0",
-                         "size":  15458139,
-                         "notes":  "",
-                         "publishedAt":  "2026-11-07T03:35:16+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.13",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.13-x64.exe",
-                         "sha256":  "6fad9dd40995a5cb1cb3cd3caee89b8f3c780adf9671305f614c34597f6f5253",
-                         "size":  15326282,
-                         "notes":  "ÄÄƒng nháº­p tháº³ng trong tool (khÃ´ng cáº§n má»Ÿ trÃ¬nh duyá»‡t) + Ä‘Äƒng nháº­p Google; tá»± táº£i gÃ³i cÃ³ sáºµn cá»§a tÃ i khoáº£n vÃ  mua gÃ³i ngay trong tool; chuá»™t pháº£i Profile Ä‘áº§y Ä‘á»§ thao tÃ¡c, copy nhiá»u Ä‘á»‹nh dáº¡ng (uid|pass|cookie|2fa...); trá»£ lÃ½ AI Ä‘iá»u khiá»ƒn \u0026 hoÃ n thiá»‡n workflow (OpenRouter/Ollama/Claude Desktop qua MCP); lá»›p chá»‘ng crack xÃ¡c minh chá»¯ kÃ½; chia sáº» profile qua Driver.",
-                         "publishedAt":  "2026-11-03T04:24:55+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.10",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.10-x64.exe",
-                         "sha256":  "04f5a5b59eed262d13eae80c8df5bed35dc733e887b10ca22e6c06f6ce0ec1bc",
-                         "size":  15058796,
-                         "notes":  "VÃ¡ cá»­a sá»• cmd nháº¥p nhÃ¡y khi tá»± má»Ÿ láº¡i sau cáº­p nháº­t; sá»­a lá»—i má»Ÿ láº¡i app khi thÆ° má»¥c cÃ i cÃ³ dáº¥u cÃ¡ch; báº£n portable khi cáº­p nháº­t sáº½ cáº­p nháº­t ngay táº¡i thÆ° má»¥c portable.",
-                         "publishedAt":  "2026-10-27T15:23:54+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.9",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.9-x64.exe",
-                         "sha256":  "57298089e57aab65ca75caadd1d7de669ca53718736c641091a638e5305a70cf",
-                         "size":  15070673,
-                         "notes":  "Proxy V6: táº¡o proxy IPv6 trÃªn mÃ¡y (cáº§n báº£n cÃ i Ä‘áº§y Ä‘á»§ cÃ³ 3proxy); chá»n nhanh Ctrl/Shift/kÃ©o á»Ÿ má»i báº£ng; chuá»™t pháº£i Profile thÃªm GÃ¡n proxy trá»±c tiáº¿p (kho/tá»± nháº­p, 1-1, kiá»ƒm sá»‘ng); nÃºt Ä‘á»•i ngÃ´n ngá»¯ VI/EN; kÃ¨m sáºµn ffmpeg; sá»­a tá»± khá»Ÿi Ä‘á»™ng láº¡i sau cáº­p nháº­t; MCP Ä‘iá»u khiá»ƒn Proxy V6.",
-                         "publishedAt":  "2026-10-27T14:27:00+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.7",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.7-x64.exe",
-                         "sha256":  "72a29f4e7749acf83fe8a99bb3541afd2418c2f3880ce691c2d13f140cb9866f",
-                         "size":  14968213,
-                         "notes":  "Tá»± khá»Ÿi Ä‘á»™ng láº¡i sau khi cáº­p nháº­t (sá»­a lá»—i cáº­p nháº­t xong khÃ´ng má»Ÿ láº¡i); áº©n cá»­a sá»• console khi cháº¡y ná»n; thÃªm nÃºt Ä‘á»•i ngÃ´n ngá»¯ VI/EN trÃªn thanh tiÃªu Ä‘á».",
-                         "publishedAt":  "2026-10-27T10:29:45+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.6",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.6-x64.exe",
-                         "sha256":  "696679c89f4a1a64b01a413e4dc87b9922bc7836a97985c5bb7d7780f8c78343",
-                         "size":  14972667,
-                         "notes":  "",
-                         "publishedAt":  "2026-10-27T09:51:28+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.5",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.5-x64.exe",
-                         "sha256":  "4a3561141bc99e230aa2727645fcf0b54041355d4c4e682e35f7c94ebd4a88a9",
-                         "size":  14968543,
-                         "notes":  "",
-                         "publishedAt":  "2026-10-27T09:06:49+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.4",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.4-x64.exe",
-                         "sha256":  "eae3f6e3970f03d10be68e6f05cb64fc966ecac3498c3555f72b1cb804d61633",
-                         "size":  14971470,
-                         "notes":  "",
-                         "publishedAt":  "2026-10-27T08:47:17+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.3",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.3-x64.exe",
-                         "sha256":  "3256816fd9e5b7413f9bcec558f567c745722bca7b034752651b93a040279085",
-                         "size":  14975938,
-                         "notes":  "",
-                         "publishedAt":  "2026-10-27T08:15:28+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.2",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.2-x64.exe",
-                         "sha256":  "386930822cea0ad3db2448a3aa2ad9f4fddee6bc6eb8bbeb91facb036d750ae6",
-                         "size":  14962789,
-                         "notes":  "",
-                         "publishedAt":  "2026-10-27T05:55:24+00:00",
-                         "signed":  false
-                     },
-                     {
-                         "version":  "0.1.1",
-                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.1-x64.exe",
-                         "sha256":  "925d41cafc65690a2ab26621ef4b44afd11709f3c723d7186c8995dac537d743",
-                         "size":  13002116,
-                         "notes":  "",
-                         "publishedAt":  "2026-10-27T05:05:51+00:00",
-                         "signed":  false
-                     }
-                 ]
+ "channel": "stable",
+ "releases": [
+  {
+   "version": "0.1.30",
+   "url": "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261130091039/edge-config-0.1.30-x64.exe",
+   "sha256": "a856e8e4446ee54bd0d0dc372640532451ed66fd73680beb33d5a1e3a786b01f",
+   "size": 196558787,
+   "notes": "Passkey: tạo & đăng nhập passkey (Google…) ngay trên máy, không cần quét QR; lưu theo profile & mang đi được. Đăng video Facebook theo lịch dạng hàng đợi: tự chia nhỏ mỗi ngày để FB không chặn, báo trạng thái/quá giờ vào Excel. Cải tiến Tự động hoá & Lịch chạy + nhiều sửa lỗi ổn định.",
+   "publishedAt": "2026-11-30T02:06:59+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.28",
+   "url": "https://dl.lvc.vn/app/channel/stable/edge-config-0.1.28-x64.exe",
+   "sha256": "4a476fad52a74316d17c500d2f77368021fa9f9b9aef2bae7333697dcd365f9c",
+   "size": 196542291,
+   "notes": "",
+   "publishedAt": "2026-11-26T16:52:03+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.14",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.14-x64.exe",
+   "sha256": "a54d9e02f1fcd1b6774f1efeb72990c340fa73efbf9b6df82b6d6247f1a8fdb0",
+   "size": 15458139,
+   "notes": "",
+   "publishedAt": "2026-11-07T03:35:16+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.13",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.13-x64.exe",
+   "sha256": "6fad9dd40995a5cb1cb3cd3caee89b8f3c780adf9671305f614c34597f6f5253",
+   "size": 15326282,
+   "notes": "Đăng nhập thẳng trong tool (không cần mở trình duyệt) + đăng nhập Google; tự tải gói có sẵn của tài khoản và mua gói ngay trong tool; chuột phải Profile đầy đủ thao tác, copy nhiều định dạng (uid|pass|cookie|2fa...); trợ lý AI điều khiển & hoàn thiện workflow (OpenRouter/Ollama/Claude Desktop qua MCP); lớp chống crack xác minh chữ ký; chia sẻ profile qua Driver.",
+   "publishedAt": "2026-11-03T04:24:55+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.10",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.10-x64.exe",
+   "sha256": "04f5a5b59eed262d13eae80c8df5bed35dc733e887b10ca22e6c06f6ce0ec1bc",
+   "size": 15058796,
+   "notes": "Vá cửa sổ cmd nhấp nháy khi tự mở lại sau cập nhật; sửa lỗi mở lại app khi thư mục cài có dấu cách; bản portable khi cập nhật sẽ cập nhật ngay tại thư mục portable.",
+   "publishedAt": "2026-10-27T15:23:54+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.9",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.9-x64.exe",
+   "sha256": "57298089e57aab65ca75caadd1d7de669ca53718736c641091a638e5305a70cf",
+   "size": 15070673,
+   "notes": "Proxy V6: tạo proxy IPv6 trên máy (cần bản cài đầy đủ có 3proxy); chọn nhanh Ctrl/Shift/kéo ở mọi bảng; chuột phải Profile thêm Gán proxy trực tiếp (kho/tự nhập, 1-1, kiểm sống); nút đổi ngôn ngữ VI/EN; kèm sẵn ffmpeg; sửa tự khởi động lại sau cập nhật; MCP điều khiển Proxy V6.",
+   "publishedAt": "2026-10-27T14:27:00+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.7",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.7-x64.exe",
+   "sha256": "72a29f4e7749acf83fe8a99bb3541afd2418c2f3880ce691c2d13f140cb9866f",
+   "size": 14968213,
+   "notes": "Tự khởi động lại sau khi cập nhật (sửa lỗi cập nhật xong không mở lại); ẩn cửa sổ console khi chạy nền; thêm nút đổi ngôn ngữ VI/EN trên thanh tiêu đề.",
+   "publishedAt": "2026-10-27T10:29:45+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.6",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.6-x64.exe",
+   "sha256": "696679c89f4a1a64b01a413e4dc87b9922bc7836a97985c5bb7d7780f8c78343",
+   "size": 14972667,
+   "notes": "",
+   "publishedAt": "2026-10-27T09:51:28+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.5",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.5-x64.exe",
+   "sha256": "4a3561141bc99e230aa2727645fcf0b54041355d4c4e682e35f7c94ebd4a88a9",
+   "size": 14968543,
+   "notes": "",
+   "publishedAt": "2026-10-27T09:06:49+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.4",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.4-x64.exe",
+   "sha256": "eae3f6e3970f03d10be68e6f05cb64fc966ecac3498c3555f72b1cb804d61633",
+   "size": 14971470,
+   "notes": "",
+   "publishedAt": "2026-10-27T08:47:17+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.3",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.3-x64.exe",
+   "sha256": "3256816fd9e5b7413f9bcec558f567c745722bca7b034752651b93a040279085",
+   "size": 14975938,
+   "notes": "",
+   "publishedAt": "2026-10-27T08:15:28+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.2",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.2-x64.exe",
+   "sha256": "386930822cea0ad3db2448a3aa2ad9f4fddee6bc6eb8bbeb91facb036d750ae6",
+   "size": 14962789,
+   "notes": "",
+   "publishedAt": "2026-10-27T05:55:24+00:00",
+   "signed": false
+  },
+  {
+   "version": "0.1.1",
+   "url": "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.1-x64.exe",
+   "sha256": "925d41cafc65690a2ab26621ef4b44afd11709f3c723d7186c8995dac537d743",
+   "size": 13002116,
+   "notes": "",
+   "publishedAt": "2026-10-27T05:05:51+00:00",
+   "signed": false
+  }
+ ]
 }
