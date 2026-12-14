@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.36",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261214231513/edge-config-0.1.36-x64.exe",
+                         "sha256":  "710d699302573ebaa4922e0460cf0b17a92e2189d6ae3923f2d7d4271812c409",
+                         "size":  197307401,
+                         "notes":  "Menu chuột phải danh sách dài (vd Chạy kịch bản nhiều kịch bản) tự giới hạn chiều cao + thanh cuộn, không tràn màn hình.",
+                         "publishedAt":  "2026-12-14T10:47:02+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.35",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261214091537/edge-config-0.1.35-x64.exe",
                          "sha256":  "35ca9583466fc4c3cde8531509ca2d00975bd9c8c381f1bfc2bbb41ab4cc173d",
