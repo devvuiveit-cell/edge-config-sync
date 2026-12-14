@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.35",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261214091537/edge-config-0.1.35-x64.exe",
+                         "sha256":  "35ca9583466fc4c3cde8531509ca2d00975bd9c8c381f1bfc2bbb41ab4cc173d",
+                         "size":  197287938,
+                         "notes":  "• Menu tài khoản: xem phiên bản, \"Có gì mới\", \"Kiểm tra cập nhật\" và liên hệ Zalo/Telegram.\n• Có bản mới ⇒ hộp cho chọn Cập nhật ngay / Để sau.\n• Chép cookie đọc thẳng từ profile — không mở trình duyệt.\n• Thêm Chép proxy (kèm mật khẩu) + Cập nhật cookie từ profile.\n• Đọc OTP/mail báo rõ lý do khi lỗi (chưa có token / chưa có mật khẩu mail).",
+                         "publishedAt":  "2026-12-13T14:04:21+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.34",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261212232206/edge-config-0.1.34-x64.exe",
                          "sha256":  "14222e10486ff89cf6ba692ea9e1f24a020ad315bd71f462ff1c0f05595d2936",
