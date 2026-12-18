@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.37",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261218120729/edge-config-0.1.37-x64.exe",
+                         "sha256":  "26bcb30d493fc59c5a977939a57ef1b0e053f39cdbc0294fa3137b0c01e0cf6f",
+                         "size":  197332655,
+                         "notes":  "",
+                         "publishedAt":  "2026-12-18T05:06:18+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.36",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261214231513/edge-config-0.1.36-x64.exe",
                          "sha256":  "710d699302573ebaa4922e0460cf0b17a92e2189d6ae3923f2d7d4271812c409",
