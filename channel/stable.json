@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.39",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261218174843/edge-config-0.1.39-x64.exe",
+                         "sha256":  "5a1153420f3cd2d62a051c1340a43926bb9ff79e354428013512875c73d6def5",
+                         "size":  197344339,
+                         "notes":  "Fix đăng nhập khi bật VPN (gợi ý rõ), dialog vừa màn nhỏ, tạo profile trên màn 1280x720, thông báo lỗi gọn; phiên đăng nhập 7 ngày.",
+                         "publishedAt":  "2026-12-18T10:46:36+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.37",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261218124855/edge-config-0.1.37-x64.exe",
                          "sha256":  "26bcb30d493fc59c5a977939a57ef1b0e053f39cdbc0294fa3137b0c01e0cf6f",
