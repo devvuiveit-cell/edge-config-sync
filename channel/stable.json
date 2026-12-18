@@ -3,7 +3,7 @@
     "releases":  [
                      {
                          "version":  "0.1.37",
-                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261218120729/edge-config-0.1.37-x64.exe",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261218124855/edge-config-0.1.37-x64.exe",
                          "sha256":  "26bcb30d493fc59c5a977939a57ef1b0e053f39cdbc0294fa3137b0c01e0cf6f",
                          "size":  197332655,
                          "notes":  "",
