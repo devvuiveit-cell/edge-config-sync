@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.40",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261219110733/edge-config-0.1.40-x64.exe",
+                         "sha256":  "b50018ef0eb3156b40020cd0f609d7f9b8476a4835b4d82924a2d02814cddd4a",
+                         "size":  197338202,
+                         "notes":  "Sửa: đăng nhập thành công mà chưa có gói vẫn vào được app (hiện banner \u0027chưa có gói\u0027), không còn kẹt ở màn đăng nhập; mở trình duyệt đăng nhập Google đúng cách; tải bản cập nhật bền hơn trên mạng chậm.",
+                         "publishedAt":  "2026-12-19T02:34:26+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.39",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261218174843/edge-config-0.1.39-x64.exe",
                          "sha256":  "5a1153420f3cd2d62a051c1340a43926bb9ff79e354428013512875c73d6def5",
