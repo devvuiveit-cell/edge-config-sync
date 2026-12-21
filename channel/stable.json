@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.43",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261221172523/edge-config-0.1.43-x64.exe",
+                         "sha256":  "1c7b980039747c0f589bb54de87b5e0234686fb66a45c4b51fb92ea8bdcef32c",
+                         "size":  197330993,
+                         "notes":  "Cập nhật 0.1.43: thêm liên kết Zalo/Telegram ở màn hình chưa có gói; chặn rõ ràng khi chưa có gói kèm nút \u0027Kiểm tra lại gói\u0027; cải thiện ổn định và đo lường sử dụng để hỗ trợ tốt hơn.",
+                         "publishedAt":  "2026-12-20T14:46:05+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.40",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261219110733/edge-config-0.1.40-x64.exe",
                          "sha256":  "b50018ef0eb3156b40020cd0f609d7f9b8476a4835b4d82924a2d02814cddd4a",
