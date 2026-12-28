@@ -2,6 +2,15 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.45",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261228185906/edge-config-0.1.45-x64.exe",
+                         "sha256":  "4f5c5f2fe880bfaed851f98659b4d41afdb3e7ef8f9c329c64f3420916cc9ccd",
+                         "size":  196763574,
+                         "notes":  "SỬA LỖI QUAN TRỌNG: thay nhân trình duyệt (bản trước chạy bằng thông số máy thật). Cập nhật xong hãy đóng và mở lại mọi profile.",
+                         "publishedAt":  "2026-12-28T11:50:08+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.43",
                          "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261221172523/edge-config-0.1.43-x64.exe",
                          "sha256":  "1c7b980039747c0f589bb54de87b5e0234686fb66a45c4b51fb92ea8bdcef32c",
