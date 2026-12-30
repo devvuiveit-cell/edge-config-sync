@@ -2,8 +2,17 @@
     "channel":  "stable",
     "releases":  [
                      {
+                         "version":  "0.1.48",
+                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261230105452/edge-config-0.1.48-x64.exe",
+                         "sha256":  "e7b844938b4dba4b28474bf07faf7aa310a1cfa98133d8ab4f516ced956edba3",
+                         "size":  196865261,
+                         "notes":  "Thêm khối \"Vượt Cloudflare\" (tự dò + bấm qua Turnstile) và cập nhật nhân trình duyệt kèm theo: bấm được vào khung bảo vệ khác miền (Cloudflare, game, trình nhúng).",
+                         "publishedAt":  "2026-12-29T19:36:26+00:00",
+                         "signed":  false
+                     },
+                     {
                          "version":  "0.1.47",
-                         "url":  "https://github.com/devvuiveit-cell/edge-config-sync/releases/download/r-20261229014830/edge-config-0.1.47-x64.exe",
+                         "url":  "https://raw.githubusercontent.com/devvuiveit-cell/edge-config-sync/main/channel/edge-config-0.1.47-x64.exe",
                          "sha256":  "cc568f332f7bd11e06990c913d6f7fb70a535b956c15f19bf7c0af61145373ac",
                          "size":  196834536,
                          "notes":  "",
